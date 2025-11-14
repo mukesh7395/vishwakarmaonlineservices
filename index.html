@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishwakarma Online Services | Your Trusted Digital Partner</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="icon" href="logo.png" />
+
+  <style>
+    @keyframes fadeIn { 
+      from { opacity: 0; transform: translateY(20px); } 
+      to { opacity: 1; transform: translateY(0); } 
+    }
+    .animate-fade { animation: fadeIn 1s ease forwards; }
+    .shadow-glow { box-shadow: 0 0 25px rgba(59,130,246,0.6); }
+    .neon { text-shadow: 0 0 10px #3b82f6, 0 0 20px #3b82f6; }
+  </style>
+</head>
+
+<body class="bg-black text-gray-200 font-sans">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 w-full bg-black/60 backdrop-blur-lg shadow-lg z-50 border-b border-blue-900/40">
+    <nav class="max-w-6xl mx-auto flex justify-between items-center px-4 py-3">
+      <div class="flex items-center gap-3">
+        <img src="logo.png" alt="Vishwakarma Logo" class="h-10 drop-shadow-lg" />
+        <h1 class="text-lg font-extrabold text-blue-400 neon">Vishwakarma Online Services</h1>
+      </div>
+      <div class="space-x-6 font-semibold">
+        <a href="index.html" class="text-blue-400 border-b-2 border-blue-500 pb-1">Home</a>
+        <a href="services.html" class="hover:text-blue-400 transition">Services</a>
+        <a href="contact.html" class="hover:text-blue-400 transition">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION WITH BACKGROUND VIDEO -->
+  <section class="relative min-h-screen flex flex-col justify-center items-center text-center px-6 overflow-hidden">
+
+    <!-- Background Video -->
+    <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover opacity-40">
+      <source src="https://cdn.coverr.co/videos/coverr-cyber-lines-technology-background-0170/1080p.mp4" type="video/mp4">
+    </video>
+
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-r from-blue-900/80 via-blue-800/70 to-black/80"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-3xl animate-fade">
+      <img src="logo.png" alt="Logo" class="w-48 mx-auto mb-8 bg-gray-900 rounded-2xl p-4 shadow-glow" />
+
+      <h1 class="text-4xl md:text-5xl font-extrabold mb-4 neon">
+        Your Trusted Partner for All Online & Government Services
+      </h1>
+
+      <p class="text-blue-200 text-lg mb-8">
+        Fast, Reliable & Hassle-free Digital Solutions — CSC, PAN, Aadhaar, IRCTC, Bill Pay & More.
+      </p>
+
+      <div class="flex justify-center gap-4 flex-wrap">
+        <a href="services.html"
+           class="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold shadow-lg hover:bg-blue-500 hover:scale-105 transition">
+          Explore Services
+        </a>
+
+        <button onclick="openPopup()"
+                class="bg-green-500 text-white px-8 py-3 rounded-full font-semibold shadow-lg hover:bg-green-400 hover:scale-105 transition">
+          📩 Enquiry Now
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS SECTION -->
+  <section class="max-w-6xl mx-auto px-6 py-20 text-center">
+    <h2 class="text-3xl font-bold text-blue-400 mb-10 neon">Why Choose Vishwakarma Online Services?</h2>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="p-6 rounded-2xl bg-gray-900/80 border border-blue-800 shadow-glow hover:shadow-blue-600/50 transition">
+        <div class="text-4xl mb-3">⚡</div>
+        <h3 class="font-bold text-blue-400 mb-2">Fast & Reliable</h3>
+        <p class="text-gray-400 text-sm">Quick, professional support for all digital services.</p>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-gray-900/80 border border-blue-800 shadow-glow hover:shadow-green-500/50 transition">
+        <div class="text-4xl mb-3">💼</div>
+        <h3 class="font-bold text-blue-400 mb-2">All Services</h3>
+        <p class="text-gray-400 text-sm">CSC, IRCTC booking, PAN/Aadhaar help & more.</p>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-gray-900/80 border border-blue-800 shadow-glow hover:shadow-yellow-400/50 transition">
+        <div class="text-4xl mb-3">🔒</div>
+        <h3 class="font-bold text-blue-400 mb-2">Secure Process</h3>
+        <p class="text-gray-400 text-sm">Your documents & data are fully safe with us.</p>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-gray-900/80 border border-blue-800 shadow-glow hover:shadow-red-400/50 transition">
+        <div class="text-4xl mb-3">👨‍💼</div>
+        <h3 class="font-bold text-blue-400 mb-2">Expert Support</h3>
+        <p class="text-gray-400 text-sm">Professionally guided services every time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="bg-gray-900 py-20 border-t border-blue-900/50">
+    <div class="max-w-5xl mx-auto text-center px-6">
+      <h2 class="text-3xl font-bold text-blue-400 mb-6 neon">About Us</h2>
+
+      <p class="text-gray-300 text-lg leading-relaxed">
+        <b>Vishwakarma Online Services</b> offers complete digital, government and travel services.
+        We make online tasks smooth, fast, and trustworthy.
+      </p>
+
+      <p class="mt-6 font-semibold text-blue-300">
+        👤 Owned & Managed by: <span class="text-gray-100">Mukesh Vishwakarma</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-blue-300 text-center py-5 border-t border-blue-900/40">
+    <p>© 2025 Vishwakarma Online Services | Designed by Mohan Vishwakarma</p>
+  </footer>
+
+  <!-- LEFT CONTACT MENU -->
+  <div id="contactToggle" class="fixed bottom-6 left-6 z-50">
+    <button onclick="toggleContactMenu()"
+      class="bg-blue-600 text-white px-5 py-3 rounded-full shadow-lg font-semibold hover:bg-blue-500 transition flex items-center gap-2">
+      📞 Contact
+    </button>
+
+    <div id="contactMenu"
+      class="hidden mt-3 bg-gray-900 border border-blue-700 text-gray-200 rounded-2xl shadow-xl w-56 p-4">
+
+      <a href="https://wa.me/918574976340?text=Hello%20Mukesh%2C%20I%20need%20help."
+         target="_blank"
+         class="block w-full mb-3 bg-green-500 text-white px-4 py-2 rounded-lg text-center hover:bg-green-400 transition">
+         💬 WhatsApp Chat
+      </a>
+
+      <button onclick="openPopup()" 
+        class="block w-full bg-blue-600 text-white px-4 py-2 rounded-lg text-center hover:bg-blue-500 transition">
+        📩 Send Enquiry
+      </button>
+    </div>
+  </div>
+
+  <!-- RIGHT WHATSAPP FLOAT -->
+  <a href="https://wa.me/918574976340?text=Hello%2C%20I%20want%20to%20enquire%20about%20your%20services."
+     target="_blank" 
+     class="fixed bottom-6 right-6 bg-green-500 text-white text-2xl rounded-full p-3 shadow-lg hover:scale-110 transition">
+     💬
+  </a>
+
+  <!-- POPUP FORM -->
+  <div id="popupForm" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50">
+    <div class="bg-gray-900 border border-blue-800 rounded-2xl shadow-glow p-8 w-96 relative animate-fade">
+      
+      <button onclick="closePopup()" class="absolute top-3 right-3 text-gray-400 hover:text-red-500 text-xl">✖</button>
+
+      <h3 class="text-xl font-bold text-blue-400 mb-4 text-center">Send Enquiry</h3>
+
+      <form id="enquiryForm">
+        <input type="text" placeholder="Your Name"
+               class="w-full bg-gray-800 border border-gray-700 text-gray-200 p-3 rounded-lg mb-3" required>
+
+        <input type="tel" placeholder="Phone Number"
+               class="w-full bg-gray-800 border border-gray-700 text-gray-200 p-3 rounded-lg mb-3" required>
+
+        <textarea placeholder="Your Message"
+                  class="w-full bg-gray-800 border border-gray-700 text-gray-200 p-3 rounded-lg mb-3" rows="3" required></textarea>
+
+        <button class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-500 transition">
+          Submit
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script>
+    function openPopup() { document.getElementById('popupForm').classList.remove('hidden'); }
+    function closePopup() { document.getElementById('popupForm').classList.add('hidden'); }
+    function toggleContactMenu() {
+      let menu = document.getElementById('contactMenu');
+      menu.classList.toggle('hidden');
+    }
+    document.getElementById('enquiryForm').addEventListener('submit', e => {
+      e.preventDefault();
+      alert('✅ Thank you! We will contact you shortly.');
+      closePopup();
+    });
+  </script>
+
+</body>
+</html>
